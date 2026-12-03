@@ -1,0 +1,1 @@
+import{r as e}from"./auth-0UNHqLTL.js";var t={none:0,view:1,handle:1,edit:2};function n(t){let n=e(e=>e.isSuperUser),r=e(e=>e.memberRole),i=e(e=>e.permissions);return n||r===`orgAdmin`?`edit`:i?.[t]??`none`}function r(e,r){return t[n(e)]>=t[r]}export{n,r as t};

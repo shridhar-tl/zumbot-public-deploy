@@ -1,0 +1,1 @@
+import{t as e}from"./UserEditor-BV0e9Ank.js";import{t}from"./jsx-runtime-DcDOQwPB.js";var n=t();function r(){return(0,n.jsx)(e,{mode:`org`})}export{r as default};

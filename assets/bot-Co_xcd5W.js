@@ -1,0 +1,1 @@
+import{o as e}from"./auth-0UNHqLTL.js";var t=e(()=>({selectedBot:void 0,selectedBotId:void 0,botsList:[],botsMap:{}}));export{t};
